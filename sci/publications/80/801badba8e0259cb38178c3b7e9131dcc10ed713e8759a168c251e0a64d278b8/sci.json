@@ -1,0 +1,30 @@
+{
+  "title": "A motor-imagery study pooled 75 trials of a different task with left/right trials",
+  "abstract": "We reproduced a published EEG analysis from 22 original recordings and checked its task labels. Five runs tested both fists versus both feet and contributed 75 of 330 trials described as left versus right imagery. After restricting to the intended task, one fixed contrast between left and right electrodes reached an AUC of 0.620 on four independent people. The published sensor average reached 0.467 on the same trials. We found little evidence that the tested pre-cue entropy features improved prediction in this small sample.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "reproduction",
+    "EEG",
+    "task labels",
+    "motor imagery"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7d164798550d2e0cb6583199fe4eaa9a54a136b3a0f169ac2628914ef951adc5",
+      "relations": [
+        "uses",
+        "reviews",
+        "challenges"
+      ],
+      "reason": "We replay the signed analysis and test its left-right interpretation after separating the two imagery tasks."
+    },
+    {
+      "target": "https://doi.org/10.13026/C28G6P"
+    }
+  ]
+}

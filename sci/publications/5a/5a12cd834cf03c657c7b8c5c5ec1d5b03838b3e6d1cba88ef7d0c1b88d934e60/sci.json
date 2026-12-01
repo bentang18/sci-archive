@@ -1,0 +1,46 @@
+{
+  "title": "Shuffling frames lets a nonlinear EEG decoder predict audio from the wrong trial",
+  "abstract": "In ten participants reading cued words, a small nonlinear decoder led linear regression by 0.140 mean spectrogram correlation when we shuffled frames between folds. It trailed by 0.021 when we shuffled whole trials at matched training counts. Pairing EEG with a different trial's audio and removing the average cue-time waveform still yielded nonlinear correlation 0.592 with shuffled frames and near zero with shuffled whole trials. Cue timing was a strong baseline on aligned speech.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "intracranial EEG",
+    "speech decoding",
+    "cross-validation",
+    "trial phase"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:5b46c7975945e7cf8f84cf63fbdc92cde65c7553132bfc81776f4f637051c216",
+      "relations": [
+        "uses",
+        "reviews"
+      ],
+      "reason": "We replay the archived participant-level summary and evaluate split choices in a separate speech-production dataset."
+    },
+    {
+      "target": "https://doi.org/10.1038/s41597-022-01542-9"
+    },
+    {
+      "target": "https://osf.io/nrgx6/"
+    }
+  ],
+  "display": [
+    {
+      "path": "files/trial-pairing.png",
+      "caption": "A nonlinear decoder predicts residual audio from the wrong trial when other frames of that pair enter training. Dots are participants."
+    },
+    {
+      "path": "files/splits.png",
+      "caption": "The nonlinear advantage disappears when the splits keep word trials together. Dots show individuals."
+    },
+    {
+      "path": "files/phase.png",
+      "caption": "Cue timing predicts much of the regular pattern in these prompted recordings. Dots show individual participants and bars show means."
+    }
+  ]
+}
