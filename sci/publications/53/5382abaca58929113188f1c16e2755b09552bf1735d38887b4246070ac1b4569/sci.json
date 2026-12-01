@@ -1,0 +1,47 @@
+{
+  "title": "Posterior EEG in the 250 ms after the cue marker predicts the cued side in 24 unseen people",
+  "abstract": "In a public EEG task, a visual target marks which hand a person should imagine moving. We tested whether a simple decoder can read the instructed side from eight electrodes at the back of the head during the 250 ms after the cue marker. A fixed classifier trained on 23 people reached 62.1% balanced accuracy on 24 held-out people. The same electrodes before the cue gave 50.3%. Cue side and instructed hand coincide, so these data cannot identify which process produces the early signal. A separate arrow-cue dataset also contained early label information in both posterior EEG and recorded eye channels.",
+  "categories": [
+    {
+      "scheme": "arxiv",
+      "code": "q-bio.NC"
+    }
+  ],
+  "keywords": [
+    "EEG",
+    "motor imagery",
+    "visual cue",
+    "cross-subject decoding"
+  ],
+  "citations": [
+    {
+      "target": "sci:sha256:7d164798550d2e0cb6583199fe4eaa9a54a136b3a0f169ac2628914ef951adc5",
+      "relations": [
+        "uses"
+      ],
+      "reason": "We use the earlier report to identify participants to exclude from the new cross-subject test."
+    },
+    {
+      "target": "https://doi.org/10.13026/C28G6P"
+    },
+    {
+      "target": "https://pubmed.ncbi.nlm.nih.gov/15188875/"
+    },
+    {
+      "target": "https://doi.org/10.3389/fnrgo.2026.1804143"
+    },
+    {
+      "target": "https://bnci-horizon-2020.eu/database/data-sets",
+      "relations": [
+        "uses"
+      ],
+      "reason": "Source of the Graz BCI Competition IV 2a training, evaluation and eye-movement calibration recordings."
+    }
+  ],
+  "display": [
+    {
+      "path": "files/accuracy.png",
+      "caption": "Balanced accuracy and 95% intervals across 24 held-out people. Asterisks mark exploratory checks."
+    }
+  ]
+}
